@@ -111,10 +111,12 @@ h4 {
         text-align: center;
 }
 
-.cover img {
-        height: 150px;
-        width: 150px;
-        float: right;
+img {
+        height: 30%;
+        display: block; 
+        margin-left: auto;
+        margin-right: auto;
+        width: 30%;
 }
 
 

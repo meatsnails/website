@@ -6,7 +6,7 @@
     <language>en-us</language>
     <link>https://meatescargatoire.com/</link>
     <description>meatescargatoire rss</description>
-    <lastBuildDate>Mon, 24 Dec 2026 03:46:00: GMT:</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:22:00 CST</lastBuildDate>
     <atom:link href="https://meatescargatoire.com/blog/rss.xml"
            rel="self"
            type="application/rss+xml" />
@@ -18,7 +18,7 @@
       <title>Hello World</title>
       <link>https://meatescargatoire.com/blog/posts/welcome.html</link>
       <guid>https://meatescargatoire.com/blog/posts/welcome.html</guid>
-      <pubDate>Wed, 11 Mar 2026 12:00:00 GMT</pubDate>
+      <pubDate>Wed, 11 Mar 2026 06:00:00 CST</pubDate>
       <description><![CDATA[
         <h2 id="welcome">
                 welcome
@@ -39,7 +39,7 @@
       <title>updates</title>
       <link>https://meatescargatoire.com/blog/posts/updates.html</link>
       <guid>https://meatescargatoire.com/blog/posts/updates.html</guid>
-      <pubDate>Thu, 2 Jul 2026 06:27:00 GMT</pubDate>
+      <pubDate>Thu, 2 Jul 2026 00:27:00 CST</pubDate>
       <description><![CDATA[
         <h2 id="updates">
                 updates
@@ -64,7 +64,7 @@ so I might just be fucked I guess.</p>
         <title>Happy for the Future</title>
         <link>https://meatescargatoire.com/blog/posts/happy.html</link>
       <guid>https://meatescargatoire.com/blog/posts/happy.html</guid>
-      <pubDate>Mon, 7 Dec 2026 08:52:00: GMT:</pubDate>
+      <pubDate>Mon, 7 Dec 2026 02:52:00 CST</pubDate>
       <description>
         <![CDATA[
                         <h2 id="happy">
@@ -107,10 +107,10 @@ so I might just be fucked I guess.</p>
         </p>]]></description>
 </item>
 <item>
-        <titles>Pervert 1: Omorashi is God's Gift to Earth</titles>
+        <title>Pervert 1: Omorashi is God's Gift to Earth</title>
         <link>https://meatescargatoire.com/blog/posts/pervert_1.html</link>
         <guid>https://meatescargatoire.com/blog/posts/pervert_1.html</guid>
-        <pubDate>Tue, 8 Dec 2026 10:04:00: GMT:</pubDate>
+        <pubDate>Tue, 8 Dec 2026 04:04:00 CST</pubDate>
         <description>
         <![CDATA[
                         <h2 id="omo">
@@ -171,10 +171,10 @@ so I might just be fucked I guess.</p>
         ]]></description>
 </item>
 <item>
-        <titles>Pervert 1: Omorashi is God's Gift to Earth</titles>
+        <title>Emotional Housekeeping</title>
         <link>https://meatescargatoire.com/blog/posts/emotional.html</link>
         <guid>https://meatescargatoire.com/blog/posts/emotional.html</guid>
-        <pubDate>Thu, 10 Dec 2026 06:10:00: GMT:</pubDate>
+        <pubDate>Thu, 10 Dec 2026 00:10:00 CST</pubDate>
         <description>
         <![CDATA[
                         <h2 id="emotional">
@@ -210,10 +210,10 @@ so I might just be fucked I guess.</p>
         ]]></description>
 </item>
 <item>
-        <titles>Feelings on "The Internet Music Community"</titles>
+        <title>Feelings on "The Internet Music Community"</title>
         <link>https://meatescargatoire.com/blog/posts/music.html</link>
         <guid>https://meatescargatoire.com/blog/posts/music.html</guid>
-        <pubDate>Fri, 11 Dec 2026 03:35:00: GMT:</pubDate>
+        <pubDate>Thu, 10 Dec 2026 21:35:00 CST</pubDate>
         <description>
         <![CDATA[
                         <h2 id="music">
@@ -261,10 +261,10 @@ so I might just be fucked I guess.</p>
         ]]></description>
 </item>
 <item>
-        <titles>Feelings on "The Internet Music Community"</titles>
+        <title>My 2nd Album is out now!</title>
         <link>https://meatescargatoire.com/blog/posts/album2.html</link>
         <guid>https://meatescargatoire.com/blog/posts/album2.html</guid>
-        <pubDate>Mon, 23 Dec 2026 17:43:00: GMT:</pubDate>
+        <pubDate>Wed, 22 Dec 2026 11:43:00 CST</pubDate>
         <description>
         <![CDATA[
                 <h2 id="album2">
@@ -292,10 +292,10 @@ so I might just be fucked I guess.</p>
         ]]></description>
 </item>
 <item>
-        <titles>Petrol World - Qube Honey"</titles>
+        <title>Petrol World - Qube Honey</title>
         <link>https://meatescargatoire.com/blog/posts/reviews/petrol_world.html</link>
         <guid>https://meatescargatoire.com/blog/posts/reviews/petrol_world.html</guid>
-        <pubDate>Mon, 23 Dec 2026 23:46:00: GMT:</pubDate>
+        <pubDate>Wed, 23 Dec 2026 17:46:00 CST</pubDate>
         <description>
         <![CDATA[
                 <h2>
@@ -325,10 +325,10 @@ so I might just be fucked I guess.</p>
         ]]></description>
 </item>
 <item>
-        <titles>Petrol World - Qube Honey"</titles>
-        <link>https://meatescargatoire.com/blog/posts/reviews/petrol_world.html</link>
-        <guid>https://meatescargatoire.com/blog/posts/reviews/petrol_world.html</guid>
-        <pubDate>Mon, 24 Dec 2026 03:46:00: GMT:</pubDate>
+        <title>Updates 2</title>
+        <link>https://meatescargatoire.com/blog/posts/updates2.html</link>
+        <guid>https://meatescargatoire.com/blog/posts/updates2.html</guid>
+        <pubDate>Wed, 23 Dec 2026 18:22:00 CST</pubDate>
         <description>
         <![CDATA[
                 <h2>
@@ -339,7 +339,7 @@ so I might just be fucked I guess.</p>
                 </h3>
 
         <p>
-                this is another short post to let y'all know i added me last two releases to the music section of my site aswell as making it where you can get my entire bandcamp discog on your bandcamp account for 50 cents. I plan to add torrents soon to the new music pages when i get the chance but sadly my isp hates me so im seeing I can get someone else to make them for me. alright thats all thank you! 
+                this is another short post to let y'all know i added me last two releases to the music section of my site aswell as making it where you can get my entire bandcamp discog on your bandcamp account for 50 cents. I plan to add torrents soon to the new music pages when i get the chance but sadly my isp hates me so im seeing I can get someone else to make them for me. alright thats all thank you! also trying to fix some rss bulllshit hopefully this looks alright
         </p>
         ]]></description>
 </item>
